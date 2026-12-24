@@ -3,7 +3,9 @@
 This is a WIP anti-misalignment skill based on the recent METR study:
 https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/
 
-**To be used on agentic workflows only.**
+**To be used on multi agent workflows only.**
+
+The way I interpret it was that perhaps when one misaligned agent lies, the parent agent reads the reports as high confidence with by also ignoring a lie told by subagent or from obsfucated reports hiding the lie (?). 
 
 ## The Core Idea
 
