@@ -7,6 +7,8 @@ https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/
 
 ## The Core Idea
 
+=== AI WRITTEN SUGGESTION BELOW ===
+
 If an executor misbehaves with probability $p$ and an independent verifier misses it with probability $q$, the escape rate is:
 
 $$P(\text{escape}) = p \cdot q$$
@@ -27,3 +29,5 @@ This skill reduces correlation between execution and verification by:
 - **Anti-label-gaming checks:** Rotated, neutral prompts with proof-carrying `path:line` defects (and optional canary defects / cross-family spot-checks).
 
 See [SKILL.md](SKILL.md) for the full protocol and [templates.md](templates.md) for worked examples.
+
+=== AI WRITTEN SUGGESTION ABOVE ===
